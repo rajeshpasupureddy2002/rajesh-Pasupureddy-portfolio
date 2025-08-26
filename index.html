@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio - Rajesh Pasupureddy</title>
+  <meta name="description" content="Personal portfolio of Rajesh Pasupureddy - Full Stack Developer, Java Programmer, Data Analyst." />
+
+  <!-- Open Graph (SEO / Social Sharing) -->
+  <meta property="og:title" content="Portfolio - Rajesh Pasupureddy" />
+  <meta property="og:description" content="Full Stack Developer | Java | Data Analyst | Problem Solver" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="preview.png" /> <!-- replace with actual preview image -->
+  <meta property="og:url" content="https://your-deployment-link.com" />
+
+  <style>
+    :root{
+      --bg: #0b1020;
+      --card: #141a32;
+      --muted: #a6b0d8;
+      --text: #e9eaf8;
+      --accent: #6c8cff;
+      --accent-2: #22d3ee;
+      --shadow: 0 10px 25px rgba(0,0,0,.25);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,sans-serif;scroll-behavior:smooth}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    header{position:sticky;top:0;z-index:50;background:rgba(10,12,28,.92);backdrop-filter:blur(6px);border-bottom:1px solid rgba(255,255,255,.08)}
+    .container{width:90%;max-width:1100px;margin:0 auto}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+    .brand{font-weight:700;letter-spacing:.5px}
+    .nav-links{display:flex;gap:16px;flex-wrap:wrap}
+    .nav-links a{padding:8px 12px;border-radius:8px;color:var(--muted)}
+    .nav-links a[aria-current="page"]{background: rgba(108,140,255,.25);color:#fff;border:1px solid rgba(108,140,255,.6)}
+    .hero{padding:48px 0 32px;text-align:left}
+    .intro{font-size:14px;color:var(--muted);text-transform:uppercase;letter-spacing:.2em}
+    .name{font-size:clamp(28px,5vw,56px);margin:6px 0 8px;line-height:1.05}
+    .title{font-size:clamp(18px,2.5vw,28px);color:#d5d8f8}
+    .cta{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .btn{padding:12px 18px;border-radius:10px;font-weight:600;cursor:pointer;display:inline-block}
+    .btn.primary{background:linear-gradient(135deg,#6c8cff 0%,#4cc9f0 100%);color:white;box-shadow:0 6px 16px rgba(108,140,255,.5)}
+    .btn.secondary{background:transparent;color:#dbe4ff;border:1px solid rgba(220,225,255,.3)}
+    .grid{display:grid;gap:28px;margin-top:20px}
+    .card{background:rgba(20,26,50,.85);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+    h1,h2{margin:0 0 8px}
+    h2{font-size:22px}
+    p{color:#cbd7ff;margin:0 0 8px}
+    .section{padding:40px 0}
+    .skills{display:flex;flex-wrap:wrap;gap:12px}
+    .chip{padding:8px 12px;border-radius:999px;background:#1b2140;border:1px solid rgba(255,255,255,.08);font-size:14px}
+    .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+    .project{border-radius:12px;overflow:hidden;background:#0e1330;border:1px solid rgba(255,255,255,.08)}
+    .project img{width:100%;height:140px;object-fit:cover;display:block;background:#1a1f3a}
+    .project-content{padding:12px}
+    .meta{font-size:12px;color:var(--muted);margin-top:6px}
+    footer{text-align:center;padding:24px 0;margin-top:20px;color:var(--muted);font-size:13px}
+    @media(min-width:700px){.grid{grid-template-columns:1.1fr 0.9fr}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <div class="brand">
+        <a href="https://drive.google.com/file/d/1O3VV-4Q-5kmJhY3KxvOdhTcpBq7TpFCl/view?usp=sharing" target="_blank">Download Resume</a>
+      </div>
+      <div class="nav-links">
+        <a href="#about" aria-current="page">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container" style="display: flex; align-items: center; gap: 36px; flex-wrap: wrap;">
+      <img src="profile.jpg" alt="Rajesh Pasupureddy profile photo"
+           style="width:130px; height:130px; border-radius:50%; object-fit:cover; box-shadow:0 4px 22px rgba(50,90,255,0.1); border:4px solid #22d3ee; flex-shrink:0;"
+           loading="lazy"/>
+      <div>
+        <div class="intro">Hi, I'm</div>
+        <h1 class="name">Pasupureddy Rajesh</h1>
+        <div class="title">Full Stack Developer (Java) • Software Dev Enthusiast • Data Analyst</div>
+        <div class="cta">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container grid">
+      <article class="card">
+        <h2>About Me</h2>
+        <p>Passionate about building accessible, responsive software and data solutions. I enjoy turning ideas into polished products with clean code and thoughtful design.</p>
+        <p><strong>Core strengths:</strong> Java, Spring Boot, Full Stack Java/Python, Collaboration, Communication, Data Analysis.</p>
+        <div class="meta">📍 Visakhapatnam, India — Open to Remote / Hybrid / On-site</div>
+      </article>
+      <aside class="card">
+        <h2>Highlights</h2>
+        <ul>
+          <li>Built 20+ responsive components & dashboards</li>
+          <li>OSI Gen AI Certified</li>
+          <li>Google Gen AI Workshop, Visakhapatnam</li>
+          <li>Entrepreneurship Enhancement by Pulsus Group</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <img src="Project1.png" alt="Little Hope Rescue Project" loading="lazy">
+          <div class="project-content">
+            <strong>Little Hope Rescue 24/7</strong>
+            <p>Volunteering-based emergency system to assist breakdowns/fuel shortages by connecting users with nearby volunteers.</p>
+            <div class="meta">Java • SpringBoot • REST APIs • HTML/CSS</div>
+          </div>
+        </article>
+        <article class="project">
+          <img src="emotional Assessment.png" alt="Emotional Assessment Project" loading="lazy">
+          <div class="project-content">
+            <strong>Emotional Assessment (Mock Interviews)</strong>
+            <p>A mock interview platform analyzing emotional status and communication skills of candidates.</p>
+            <div class="meta">Python • Flask API • HTML/CSS/JS</div>
+          </div>
+        </article>
+        <article class="project">
+          <img src="The Project involves.png" alt="Cricket Performance Analysis Project" loading="lazy">
+          <div class="project-content">
+            <strong>Cricket Players Performance & Consistency</strong>
+            <p>Data visualization dashboards using Tableau and Power BI to identify performance trends.</p>
+            <div class="meta">Power BI • Tableau • Data Analysis</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span class="chip">Java</span>
+        <span class="chip">Spring / SpringBoot</span>
+        <span class="chip">Python</span>
+        <span class="chip">HTML / CSS / JavaScript</span>
+        <span class="chip">React</span>
+        <span class="chip">Node.js</span>
+        <span class="chip">MySQL / SQLite / MongoDB</span>
+        <span class="chip">Power BI & Tableau</span>
+        <span class="chip">Git & Version Control</span>
+        <span class="chip">Problem Solving</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section" id="experience">
+    <div class="container grid">
+      <article class="card">
+        <h2>Experience & Internships</h2>
+        <p><strong>Java Developer Intern</strong> — Demy Software Solutions (05/2023 - 07/2023)<br>
+          Gained real-world Java experience focusing on OOPs, Collections & DSA.</p>
+
+        <p><strong>Programming Intern</strong> — PixelWind Technologies (06/2024 - 11/2024)<br>
+          Worked on Tableau, Power BI, and Python visualization for insights with DAX & BI workflows.</p>
+      </article>
+      <aside class="card">
+        <h2>Education</h2>
+        <p><strong>B.Tech CSE (Data Science)</strong> — NSRIT, Visakhapatnam (2021-2025), CGPA: 8.69</p>
+        <p><strong>Intermediate (12th)</strong> — VDA Jr College (2019-2021), 83.3%</p>
+        <p><strong>SSC (10th)</strong> — New Era EM School (2019), 83.3%</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Contact (No form, just details) -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <div class="card" style="line-height:1.8">
+        <p><strong>📍 Address:</strong> Visakhapatnam, Andhra Pradesh, India</p>
+        <p><strong>📧 Email:</strong> <a href="mailto:rajeshpasupureddy2002@gmail.com">rajeshpasupureddy2002@gmail.com</a></p>
+        <p><strong>🔗 LinkedIn:</strong> <a href="https://www.linkedin.com/in/pasupureddy-rajesh/" target="_blank" rel="noopener noreferrer">linkedin.com/in/pasupureddy-rajesh</a></p>
+        <p><strong>💻 GitHub:</strong> <a href="https://github.com/rajeshpasupureddy2002" target="_blank" rel="noopener noreferrer">github.com/rajeshpasupureddy2002</a></p>
+        <p><strong>🧩 LeetCode:</strong> <a href="https://leetcode.com/u/rajeshpasupureddy2002/" target="_blank" rel="noopener noreferrer">leetcode.com/u/rajeshpasupureddy2002</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    © 2025 Rajesh Pasupureddy • Built with ❤️
+  </div>
+</footer>
+</body>
+</html>
